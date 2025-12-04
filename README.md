@@ -1,5 +1,4 @@
 # Simple Password Manager
-#### Video Demo: https://youtu.be/PwEOFZjbSvc
 #### Description:
 The Password Manager is a simple command-line tool designed to securely store and manage your passwords. It uses strong encryption techniques to protect your sensitive information.
 
